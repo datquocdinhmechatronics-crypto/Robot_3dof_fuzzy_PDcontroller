@@ -1,0 +1,27 @@
+# MATLAB / Simulink
+*.asv
+*.m~
+*.autosave
+slprj/
+*.slxc
+*.slx.r*
+*.slx.bak
+codegen/
+*.mex*
+*.o
+*.obj
+sccprj/
+*.mat
+~$*
+
+# Simulink Cache/Auto-generated
+*.slxc
+*_grt_rtw/
+*_ert_rtw/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Word temp files
+~$*.docx
